@@ -1,6 +1,6 @@
 {
   "source": "https://rss.smg.gov.mo/c_WSignal_rss.xml",
-  "checked_at": "2026-11-29T21:18:05.105336+00:00",
+  "checked_at": "2026-11-30T02:52:11.017583+00:00",
   "status": "fetched",
   "active_state": "unknown",
   "items": [
@@ -9,7 +9,7 @@
       "published": ""
     }
   ],
-  "xml_checked_at": "2026-11-30T05:18:05.105336+08:00",
+  "xml_checked_at": "2026-11-30T10:52:11.017583+08:00",
   "warnings": [
     {
       "name": "熱帶氣旋／颱風",
