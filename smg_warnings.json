@@ -1,15 +1,15 @@
 {
   "source": "https://rss.smg.gov.mo/c_WSignal_rss.xml",
-  "checked_at": "2026-12-09T02:10:36.684494+00:00",
+  "checked_at": "2026-12-09T14:55:02.284468+00:00",
   "status": "fetched",
   "active_state": "unknown",
   "items": [
     {
-      "title": "澳門於2026年12月09日09時40分發出之天氣警告",
+      "title": "澳門於2026年12月09日10時40分發出之天氣警告",
       "published": ""
     }
   ],
-  "xml_checked_at": "2026-12-09T10:10:36.684494+08:00",
+  "xml_checked_at": "2026-12-09T22:55:02.284468+08:00",
   "warnings": [
     {
       "name": "熱帶氣旋／颱風",
@@ -25,11 +25,11 @@
       "name": "暴雨",
       "source": "https://xml.smg.gov.mo/c_rainstorm.xml",
       "state": "inactive",
-      "status": "2",
-      "inforce": "-",
+      "status": "0",
+      "inforce": "0",
       "warncode": "NIL",
-      "issued_at": "2026-12-09 09:40",
-      "description": "所有暴雨警告信號於 2026年12月09日09時40分 取消。"
+      "issued_at": "2026-12-09 10:40",
+      "description": "現時沒有暴雨警告信號。"
     },
     {
       "name": "強烈季候風",
@@ -45,11 +45,11 @@
       "name": "雷暴",
       "source": "https://xml.smg.gov.mo/c_thunderstorm.xml",
       "state": "inactive",
-      "status": "2",
+      "status": "0",
       "inforce": "",
       "warncode": "",
-      "issued_at": "2026-12-09 09:40",
-      "description": "雷暴警告信號於2026年12月09日09時40分取消。"
+      "issued_at": "2026-12-09 10:40",
+      "description": "現時沒有雷暴警告信號。"
     },
     {
       "name": "風暴潮",
